@@ -89,7 +89,7 @@ graph TD
 ## Installation
 
 ### Method 1: Download Precompiled App
-Go to [Releases](https://github.com/your-username/nocturne/releases), download `Nocturne.zip`, unzip it, and drag `Nocturne.app` into your `/Applications` folder. 
+Go to [Releases](https://github.com/ipaxdersawwqfgh/nocturne/releases), download `Nocturne.zip`, unzip it, and drag `Nocturne.app` into your `/Applications` folder. 
 
 *Note: Since it is not notarized by Apple, you must bypass macOS Gatekeeper on first launch:*
 - *Right-click the app, select **Open**, and click **Open** again.*
